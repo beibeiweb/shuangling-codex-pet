@@ -6,13 +6,13 @@
 
 白发紫瞳的小龙娘大白龙：桌面宠物、四句随机完成语音，以及打开 Codex 前播放的龙娘启动动画。
 
-![大白龙](launcher/media/shuangling-icon.png)
+![旧版宠物图标](../launcher/media/shuangling-icon.png)
 
 本项目是社区定制工具，与 OpenAI 无官方关联。仅支持 **Windows x64**，需要已经安装支持自定义宠物的 Codex 桌面版、Windows 媒体组件以及 **Python 3.11 或更新版本**。安装和播放不需要 API 密钥、不调用生图或语音服务。
 
 ## 下载与安装
 
-1. 在 [Releases](https://github.com/beibeiweb/shuangling-codex-pet/releases/latest) 下载 `shuangling-codex-pet-windows-v1.0.1.zip`，或点击仓库的 **Code → Download ZIP**。
+1. 在 [v1.0.1 历史发布页](https://github.com/beibeiweb/shuangling-codex-pet/releases/tag/v1.0.1) 下载 `shuangling-codex-pet-windows-v1.0.1.zip`。
 2. 将 ZIP **完整解压**到普通文件夹。不要直接在压缩包里运行。
 3. 如果没有 Python，先从 [Python 官网](https://www.python.org/downloads/windows/) 安装 Python 3.11+，勾选加入 PATH，保留 Python Launcher 和 pythonw。
 4. 双击 `Install.cmd`。以当前用户安装，无需管理员权限。终端显示 `Installed` 才表示安装成功。
@@ -83,4 +83,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File upstream/dragon-codex-boot/s
 
 ## 来源与许可
 
-启动器基于 [dragon-codex-boot](https://github.com/yushua0808-cpu/dragon-codex-boot)，保留上游 MIT 许可及媒体说明。软件源码采用 MIT；视频、角色图、宠物图集及语音不自动适用源码许可，详见 [素材与第三方说明](THIRD_PARTY_NOTICES.md)。
+启动器基于 [dragon-codex-boot](https://github.com/yushua0808-cpu/dragon-codex-boot)，保留上游 MIT 许可及媒体说明。软件源码采用 MIT；视频、角色图、宠物图集及语音不自动适用源码许可，详见 [素材与第三方说明](../THIRD_PARTY_NOTICES.md)。
